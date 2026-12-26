@@ -1,0 +1,28 @@
+LADYNARA Static Archive v01 - Capture Audit
+HAR entries: 1144
+First-party unique paths with saved response bodies: 519
+HTML pages: 7
+
+Saved first-party MIME counts:
+  application/font-woff2: 2
+  application/javascript: 228
+  image/jpeg: 14
+  image/png: 1
+  image/webp: 87
+  text/css: 179
+  text/html: 7
+  video/mp4: 1
+
+Captured HTML pages:
+  2026-pistachio-serendipity/index.html | title=Lady nara 限定新品「開心果巧克力舒芙蕾」！巧遇冬日美好 | rewritten refs=41
+  2027-new-year-reservation/index.html | title=2027羊年聚餐首選曼谷新泰式料理餐廳，Lady nara 迎新年泰歡喜！ | rewritten refs=41
+  about/index.html | title=關於品牌｜Lady nara 泰國曼谷最強網美餐廳 | rewritten refs=39
+  index.html | title=Lady nara 創意新泰式料理餐廳 | rewritten refs=20
+  menu-catagories/index.html | title=MENU｜Lady nara 曼谷新泰式料理 | rewritten refs=39
+  news/index.html | title=最新消息｜Lady nara 創意新泰式料理 | rewritten refs=45
+  store/index.html | title=分店資訊｜Lady nara 泰國曼谷最強網美餐廳 | rewritten refs=39
+
+CSS local URL rewrites: 36
+
+Requested first-party paths without a saved response body:
+  news/2/index.html | statuses=[200]

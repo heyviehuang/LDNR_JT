@@ -1,0 +1,1 @@
+var cfturnstileElementorSettings={"sitekey":"0x4AAAAAAD5fcS4pV8NMa48s","position":"before","align":"left","theme":"light","size":"normal","appearance":"always","mode":"turnstile","recaptchaSiteKey":"","disableSubmit":"","labelEnable":"","labelText":"\u8acb\u544a\u77e5\u4f60\u662f\u771f\u4eba:"}
